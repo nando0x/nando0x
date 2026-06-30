@@ -4,7 +4,7 @@ Designer turned full-stack developer based in Brazil. I work across the stack: J
 
 I love creating websites above anything else. There's nothing quite like turning an idea into something people can actually click around in. I also build AI-assisted workflows daily, with Claude Code and other agents as part of how I ship faster and explore ideas that would otherwise just stay in my head.
 
-Outside client work, I dive into side projects for fun: writing code for GTA San Andreas mods, tinkering with game dev in Three.js and Godot, and building playful little systems with no purpose other than to entertain myself (and hopefully you too).
+Outside client work, I dive into side projects for fun: writing code for GTA San Andreas mods and building playful little systems with no purpose other than to entertain myself (and hopefully you too).
 
 ## Stack
 
@@ -13,19 +13,15 @@ Outside client work, I dive into side projects for fun: writing code for GTA San
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![CSS3](https://img.shields.io/badge/CSS_Modules-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 
 ## Currently building
 
 - Web projects for real estate and local business clients, end to end (design → frontend → backend)
 - A private GTA San Andreas multiplayer server, just for fun
-- Exploring game dev fundamentals with Three.js and Godot
 
 ## Find me
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/nandoodev)
 
 ---
 
