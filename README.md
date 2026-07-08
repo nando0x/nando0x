@@ -1,10 +1,10 @@
 # Hey, I'm Nando 👋
 
-Designer turned **vibe coder** based in Brazil. I transform ideas into digital experiences that people love to use — working across the full stack, from beautiful interfaces to solid backends.
+Designer turned vibe coder based in Brazil. I create digital solutions that solve real problems and generate revenue. I work across the full stack, from interfaces to backends.
 
-I'm constantly studying and leveling up my skills. I use Artificial Intelligence, especially **Claude**, every day as a superpower to solve problems faster, explore ideas quickly, and deliver better results for clients and personal projects.
+I'm constantly studying and improving my skills. I use Artificial Intelligence, especially Claude, every day to solve problems faster and deliver better results for my clients.
 
-I believe coding is not just about writing software — it's about creating good vibes and real value.
+I believe coding is more than writing software. It's about creating value and good vibes.
 
 ### Stack
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -16,9 +16,9 @@ I believe coding is not just about writing software — it's about creating good
 ![Claude](https://img.shields.io/badge/Claude-FF6F00?style=for-the-badge&logo=anthropic&logoColor=white)
 
 ### Currently building
-- End-to-end web solutions for real estate and local businesses (design → frontend → backend)
-- AI-powered workflows to accelerate development and creativity
-- Personal projects to deepen my skills and test new technologies
+- End-to-end web solutions for real estate and local businesses
+- AI-powered workflows to speed up development
+- Personal projects to level up my skills
 
 ### Find me
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/nandoodev)
